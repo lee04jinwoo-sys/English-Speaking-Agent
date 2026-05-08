@@ -1,0 +1,19 @@
+# Gemini 2.0 Multimodal (Latest SDK)
+google-genai
+
+# Audio Processing (Native)
+pyaudio>=0.2.13
+keyboard>=0.13.5
+
+# Environment & Configuration
+python-dotenv
+pydantic
+
+# Utilities
+requests
+pygame
+
+# Legacy (optional)
+google-generativeai
+SpeechRecognition
+gtts

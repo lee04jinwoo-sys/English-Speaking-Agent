@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+build/
+dist/
+*.spec
+
+# Secrets & Config
+.env
+*.json
+!.env.template
+!data/scenarios.json
+
+# Storage & Logs
+audio/*.wav
+audio/*.mp3
+data/logs/
+English_Speaking_Log.md
+
+# OS
+.DS_Store
+Thumbs.db
